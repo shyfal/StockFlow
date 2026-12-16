@@ -125,8 +125,6 @@ Code0 was used as a development assistance tool during the project.
 
 Document the actual tasks you completed with Code0:
 
-## AI-Assisted Development – Code0
-
 Code0 was used during development to review the StockFlow application and identify potential security and validation improvements.
 
 ### Task 1: Product Controller Security Review
@@ -159,13 +157,13 @@ AI-generated suggestions were reviewed, tested, and integrated during developmen
 ## Application Screenshots
 
 ### Login Page
-![StockFlow Login](Screenshots/login.png.png)
+![Login](Screenshots/login.png.png)
 
 ### Dashboard
-![StockFlow Dashboard](Screenshots/dashboard.png.png)
+![Dashboard](Screenshots/dashboard.png.png)
 
 ### Inventory Overview
-![Inventory Overview](Screenshots/overview.png.png)
+![Overview](Screenshots/overview.png.png)
 
 ### Add Product
 ![Add Product](Screenshots/addproduct.png.png)
