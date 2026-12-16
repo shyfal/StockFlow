@@ -142,9 +142,39 @@ Code0 was used during development to review the StockFlow application and identi
 - Identified rate-limiting, input-validation, and password-protection improvements.
 - Documented findings in `SECURITY-REVIEW.md`.
 
+### Task 3: Frontend Security and Code Quality Review
+
+- Reviewed React frontend authentication and JWT token handling.
+- Inspected protected routes, API requests, product management, and stock movement components.
+- Checked form validation, error handling, and sensitive information exposure.
+- Identified a React effect lint issue in `Dashboard.jsx`.
+- Documented the findings in `SECURITY-REVIEW.md`.
+- Verified the review findings against the frontend source code.
+
+
 **Outcome:** Code0 helped identify potential improvements without modifying the working application. Findings were reviewed and documented.
 
 AI-generated suggestions were reviewed, tested, and integrated during development.
+
+## Application Screenshots
+
+### Login Page
+![StockFlow Login](Screenshots/login.png.png)
+
+### Dashboard
+![StockFlow Dashboard](Screenshots/dashboard.png.png)
+
+### Inventory Overview
+![Inventory Overview](Screenshots/overview.png.png)
+
+### Add Product
+![Add Product](Screenshots/addproduct.png.png)
+
+### Stock In
+![Stock In](Screenshots/stockIN.png.png)
+
+### Stock Out
+![Stock Out](Screenshots/stockOUT.png.png)
 
 ## Future Improvements
 
