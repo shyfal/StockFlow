@@ -125,13 +125,24 @@ Code0 was used as a development assistance tool during the project.
 
 Document the actual tasks you completed with Code0:
 
-| Task | How Code0 Helped | My Verification |
-|---|---|---|
-| Task 1 | [Describe actual task] | [How you tested it] |
-| Task 2 | [Describe actual task] | [How you tested it] |
-| Task 3 | [Describe actual task] | [How you tested it] |
-| Task 4 | [Optional] | [How you tested it] |
-| Task 5 | [Optional] | [How you tested it] |
+## AI-Assisted Development – Code0
+
+Code0 was used during development to review the StockFlow application and identify potential security and validation improvements.
+
+### Task 1: Product Controller Security Review
+- Reviewed product creation and validation.
+- Identified duplicate SKU handling and numeric validation issues.
+- Reviewed user ownership checks.
+- Documented findings in `SECURITY-REVIEW.md`.
+- Verified findings against the product controller and model.
+
+### Task 2: Authentication Security Review
+- Reviewed user registration and login.
+- Examined bcrypt password hashing and JWT generation.
+- Identified rate-limiting, input-validation, and password-protection improvements.
+- Documented findings in `SECURITY-REVIEW.md`.
+
+**Outcome:** Code0 helped identify potential improvements without modifying the working application. Findings were reviewed and documented.
 
 AI-generated suggestions were reviewed, tested, and integrated during development.
 
